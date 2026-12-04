@@ -438,3 +438,33 @@
     opacity: 1;
     background: rgba(0, 0, 0, 0.65);
 }
+
+
+
+.noticia-imagen {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    background-color: #f8f9fa;
+    padding: 10px;
+}
+
+.noticia-imagen-detalle {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+}
+
+.noticia-imagen-detalle img {
+    display: block;
+    width: 70%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    border-radius: 8px;
+}

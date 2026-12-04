@@ -464,9 +464,9 @@
             <div class="col-md-4">
                 <div class="card shadow-lg border-0 rounded-lg overflow-hidden custom-card">
                     <!-- Imagen destacada con máximo de altura y corte -->
-                    <img src="{{ asset('uploads/' ~ noticia.imagen) }}" class="card-img-top img-fluid" 
-                         style="max-height: 250px; object-fit: cover;" alt="{{ noticia.titulo }}">
-                    
+<img src="{{ asset('uploads/' ~ noticia.imagen) }}"
+     class="card-img-top noticia-imagen"
+     alt="{{ noticia.titulo }}">
                     <div class="card-body">
                         <h5 class="card-title text-primary">{{ noticia.titulo }}</h5>
                         <p class="card-text text-muted">{{ noticia.descripcionCorta }}</p>

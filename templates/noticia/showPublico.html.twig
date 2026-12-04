@@ -8,19 +8,23 @@
     <section id="noticia-hero" class="position-relative">
         <div class="container py-5">
             <!-- Fondo de imagen para crear un gran impacto -->
-            <div class="row">
-                <div class="col-lg-12 text-center text-light">
-                    <img src="{{ asset('uploads/' ~ noticium.imagen) }}" alt="{{ noticium.titulo }}" class="img-fluid rounded-3 shadow-lg" style="max-height: 500px; object-fit: cover; width: 100%; border-radius: 12px;">
-                    <h1 class="display-4 mt-3">{{ noticium.titulo }}</h1>
-                    <p class="lead mt-3">{{ noticium.descripcionCorta }}</p>
-                </div>
-            </div>
+<div class="col-lg-12 text-center">
+    <div class="noticia-imagen-detalle">
+        <img src="{{ asset('uploads/' ~ noticium.imagen) }}"
+             alt="{{ noticium.titulo }}"
+             class="img-fluid">
+    </div>
+
+    <h1 class="display-4 mt-4 text-dark">
+        {{ noticium.titulo }}
+    </h1>
+
+    <p class="lead mt-3 text-secondary">
+        {{ noticium.descripcionCorta }}
+    </p>
+</div>
         </div>
-        <div class="position-absolute top-50 start-50 translate-middle">
-            <a href="#contenido" class="btn btn-light btn-lg shadow-sm">
-                <i class="bi bi-arrow-down-circle"></i> Leer más
-            </a>
-        </div>
+
     </section>
 
     <!-- Contenido principal de la noticia -->
