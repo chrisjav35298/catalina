@@ -468,3 +468,98 @@
     object-fit: contain;
     border-radius: 8px;
 }
+
+
+/* ==========================================
+   VIDEO INSTITUCIONAL - FUNDACIÓN
+========================================== */
+
+.fundacion-video-section {
+    background: #202426;
+    padding: 75px 20px;
+    color: #ffffff;
+}
+
+.fundacion-video-container {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.fundacion-video-header {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.fundacion-video-label {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #d5b77a;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.fundacion-video-header h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.fundacion-video-header p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #dddddd;
+}
+
+.fundacion-video-wrapper {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #000;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.4);
+}
+
+.fundacion-video-player {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+
+.fundacion-video-footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #e2d0a9;
+    font-size: 1rem;
+}
+
+.fundacion-video-footer p {
+    margin-bottom: 0;
+}
+
+.fundacion-video-footer i {
+    margin-right: 8px;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 768px) {
+
+    .fundacion-video-section {
+        padding: 45px 15px;
+    }
+
+    .fundacion-video-header h2 {
+        font-size: 1.7rem;
+    }
+
+    .fundacion-video-header p {
+        font-size: 1rem;
+    }
+
+    .fundacion-video-wrapper {
+        border-radius: 8px;
+    }
+}
